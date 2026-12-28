@@ -1,0 +1,75 @@
+<?php
+/**
+ * The home page: the page's opening text beside two posters, a tile for each
+ * menu section, then the rest of the page's blocks.
+ *
+ * @var \Omeka\Api\Representation\SitePageRepresentation $page
+ * @var \Omeka\Api\Representation\SiteRepresentation $site
+ */
+$escape = $this->plugin('escapeHtml');
+$theme = $this->SplintersTheme();
+$intro = [];
+$rest = [];
+$prepared = [];
+foreach ($page->blocks() as $block) {
+    $layout = $block->layout();
+    if (in_array($layout, ['pageTitle', 'blockGroup'])) {
+        continue;
+    }
+    if (!isset($prepared[$layout])) {
+        $this->blockLayout()->prepareRender($layout);
+        $prepared[$layout] = true;
+    }
+    if ('html' === $layout && !$rest) {
+        $intro[] = $this->blockLayout()->render($block);
+    } else {
+        $rest[] = $this->blockLayout()->render($block);
+    }
+}
+$heroItems = $theme->heroItems();
+// Tiles with a picture come first, so that each row of tiles has one height.
+$tiles = [[], []];
+foreach ($theme->sections() as $section) {
+    $picture = $theme->picture($section['item']);
+    $tiles[$picture ? 0 : 1][] = [$section, $picture];
+}
+?>
+<div class="hero">
+    <div class="wrap">
+        <div class="hero-text">
+            <h1><?php echo $escape($site->title()); ?></h1>
+            <?php echo implode('', $intro); ?>
+        </div>
+        <?php if ($heroItems): ?>
+        <div class="hero-posters">
+            <?php foreach ($heroItems as $item): ?>
+            <a href="<?php echo $escape($item->siteUrl()); ?>"><img src="<?php echo $escape($theme->picture($item)); ?>" alt="<?php echo $this->escapeHtmlAttr($item->displayTitle()); ?>"></a>
+            <?php endforeach; ?>
+        </div>
+        <?php endif; ?>
+    </div>
+</div>
+<?php foreach (array_filter($tiles) as $row): ?>
+<div class="wrap tiles">
+    <?php foreach ($row as [$section, $picture]): ?>
+    <section class="tile<?php echo $picture ? ' has-picture' : ''; ?>" style="<?php echo $this->escapeHtmlAttr($theme->style($section)); ?>">
+        <?php if ($picture): ?>
+        <img src="<?php echo $escape($picture); ?>" alt="" loading="lazy">
+        <?php endif; ?>
+        <div class="tile-text">
+            <h2><a href="<?php echo $escape($section['href']); ?>"><?php echo $escape($section['label']); ?><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a></h2>
+            <?php if ($section['children']): ?>
+            <ul>
+                <?php foreach ($section['children'] as $child): ?>
+                <li><a href="<?php echo $escape($child['href']); ?>"><?php echo $escape($child['label']); ?></a></li>
+                <?php endforeach; ?>
+            </ul>
+            <?php endif; ?>
+        </div>
+    </section>
+    <?php endforeach; ?>
+</div>
+<?php endforeach; ?>
+<?php if ($rest): ?>
+<div class="home-rest"><div class="wrap"><?php echo implode('', $rest); ?></div></div>
+<?php endif; ?>

@@ -1,0 +1,75 @@
+<?php
+/**
+ * @var array $sections
+ */
+$escape = $this->plugin('escapeHtml');
+$attr = $this->plugin('escapeHtmlAttr');
+$translate = $this->plugin('translate');
+$theme = $this->SplintersTheme();
+$site = $this->currentSite();
+$logo = $this->themeSettingAssetUrl('logo');
+
+$link = function (array $page, $class = '') use ($escape) {
+    return sprintf(
+        '<a href="%s"%s%s%s>%s</a>',
+        $escape($page['href']),
+        $class ? ' class="' . $class . '"' : '',
+        $page['current'] ? ' aria-current="page"' : '',
+        $page['target'] ? ' target="' . $escape($page['target']) . '"' : '',
+        $escape($page['label'])
+    );
+};
+$list = function (array $pages) use (&$list, $link) {
+    $html = '<ul>';
+    foreach ($pages as $page) {
+        $html .= '<li>' . $link($page) . ($page['children'] ? $list($page['children']) : '') . '</li>';
+    }
+    return $html . '</ul>';
+};
+?>
+<header class="site-header" id="site-header">
+    <div class="site-header-bar">
+        <a href="<?php echo $escape($site->url()); ?>" class="site-title">
+            <?php if ($logo): ?>
+            <img src="<?php echo $escape($logo); ?>" alt="<?php echo $attr($site->title()); ?>">
+            <?php else: ?>
+            <?php echo $escape($site->title()); ?>
+            <?php endif; ?>
+        </a>
+        <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="site-menu">
+            <span class="menu-toggle-icon" aria-hidden="true"></span><?php echo $escape($translate('Menu')); ?>
+        </button>
+        <nav class="site-menu" id="site-menu" aria-label="<?php echo $attr($translate('Main')); ?>">
+            <ul class="sections">
+                <?php foreach ($sections as $i => $section): ?>
+                <li class="section<?php echo $section['active'] ? ' is-active' : ''; ?>" style="<?php echo $attr($theme->style($section)); ?>">
+                    <?php echo $link($section, 'section-link'); ?>
+                    <?php if ($section['children']): ?>
+                    <button type="button" class="section-toggle" aria-expanded="false" aria-controls="section-panel-<?php echo $i; ?>">
+                        <span><?php echo $escape($section['label']); ?></span>
+                        <svg viewBox="0 0 24 24" width="12" height="12" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg>
+                    </button>
+                    <div class="section-panel" id="section-panel-<?php echo $i; ?>">
+                        <div class="section-panel-inner">
+                            <a class="section-panel-title" href="<?php echo $escape($section['href']); ?>">
+                                <strong><?php echo $escape($section['label']); ?></strong>
+                                <span><?php echo $escape($translate('Go to this page')); ?></span>
+                            </a>
+                            <?php echo $list($section['children']); ?>
+                            <?php if ($picture = $theme->picture($section['item'])): ?>
+                            <img src="<?php echo $escape($picture); ?>" alt="" loading="lazy">
+                            <?php endif; ?>
+                        </div>
+                    </div>
+                    <?php endif; ?>
+                </li>
+                <?php endforeach; ?>
+            </ul>
+            <button type="button" class="search-toggle" aria-expanded="false" aria-controls="site-search" aria-label="<?php echo $attr($translate('Search')); ?>">
+                <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
+            </button>
+            <div class="site-search" id="site-search"><?php echo $this->partial('common/search-form'); ?></div>
+        </nav>
+    </div>
+    <div class="menu-scrim" hidden></div>
+</header>

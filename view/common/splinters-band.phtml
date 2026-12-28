@@ -1,0 +1,28 @@
+<?php
+/**
+ * The colored band at the top of every inner page.
+ *
+ * @var string $title
+ * @var string|null $eyebrow Small text above the title
+ * @var string|null $breadcrumbs HTML
+ * @var array|null $tabs
+ */
+$escape = $this->plugin('escapeHtml');
+?>
+<div class="band">
+    <div class="wrap">
+        <?php if (!empty($breadcrumbs)): ?>
+        <nav class="breadcrumbs" aria-label="<?php echo $this->escapeHtmlAttr($this->translate('Breadcrumbs')); ?>"><?php echo $breadcrumbs; ?></nav>
+        <?php elseif (!empty($eyebrow)): ?>
+        <p class="eyebrow"><?php echo $escape($eyebrow); ?></p>
+        <?php endif; ?>
+        <h1<?php echo mb_strlen($title) > 40 ? ' class="is-long"' : ''; ?>><?php echo $escape($title); ?></h1>
+        <?php if (!empty($tabs)): ?>
+        <nav class="tabs" aria-label="<?php echo $this->escapeHtmlAttr($this->translate('In this section')); ?>">
+            <?php foreach ($tabs as $tab): ?>
+            <a href="<?php echo $escape($tab['href']); ?>"<?php echo $tab['current'] ? ' aria-current="page"' : ''; ?>><?php echo $escape($tab['label']); ?></a>
+            <?php endforeach; ?>
+        </nav>
+        <?php endif; ?>
+    </div>
+</div>

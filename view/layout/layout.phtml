@@ -1,0 +1,50 @@
+<?php
+$escape = $this->plugin('escapeHtml');
+$theme = $this->SplintersTheme();
+$site = $this->currentSite() ?: $site;
+$sections = $theme->sections();
+
+$this->htmlElement('html')->setAttribute('lang', $this->lang());
+$this->htmlElement('html')->appendAttribute('class', 'no-js');
+$this->htmlElement('body')->setAttribute('style', $theme->style($theme->currentSection()));
+$this->headMeta()->setCharset('utf-8');
+$this->headMeta()->appendName('viewport', 'width=device-width, initial-scale=1');
+$titles = array_values($this->headTitle()->getContainer()->getArrayCopy());
+$pageTitle = html_entity_decode(strip_tags($titles[0] ?? $site->title()), ENT_QUOTES | ENT_HTML5, 'UTF-8');
+$this->headTitle($site->title())->setSeparator(' · ');
+$this->headTitle()->append($this->setting('installation_title', 'Omeka S'));
+$this->headLink()->appendStylesheet($this->assetUrl('css/style.css'));
+$this->headLink()->prependStylesheet($this->assetUrl('css/iconfonts.css', 'Omeka'));
+$this->headScript()->prependFile($this->assetUrl('js/global.js', 'Omeka'));
+$this->headScript()->prependFile($this->assetUrl('vendor/jquery/jquery.min.js', 'Omeka'));
+$this->headScript()->appendFile($this->assetUrl('js/menu.js'), 'text/javascript', ['defer' => true]);
+$this->trigger('view.layout');
+$this->jsTranslate();
+$userBar = $this->userBar();
+?>
+<?php echo $this->doctype(); ?>
+<?php echo $this->htmlElement('html'); ?>
+    <head>
+        <?php echo $this->headMeta(); ?>
+        <?php echo $this->headTitle(); ?>
+        <script>document.documentElement.classList.remove('no-js');</script>
+        <link rel="preload" href="<?php echo $escape($this->assetUrl('fonts/bricolage-grotesque.woff2', null, false, false)); ?>" as="font" type="font/woff2" crossorigin>
+        <?php echo $this->headLink(); ?>
+        <?php echo $this->headStyle(); ?>
+        <?php echo $this->headScript(); ?>
+    </head>
+    <?php echo $this->htmlElement('body'); ?>
+        <a id="skipnav" href="#content"><?php echo $escape($this->translate('Skip to main content')); ?></a>
+        <?php echo $userBar; ?>
+        <?php echo $this->partial('common/splinters-header', ['sections' => $sections]); ?>
+        <main id="content" tabindex="-1">
+            <?php echo $theme->withBand($theme->plainFlickr($this->content), $pageTitle); ?>
+        </main>
+        <footer class="site-footer">
+            <div class="wrap">
+                <strong><?php echo $escape($site->title()); ?></strong>
+                <div><?php echo $this->themeSetting('footer') ?: $escape($this->translate('Powered by Omeka S')); ?></div>
+            </div>
+        </footer>
+    </body>
+</html>

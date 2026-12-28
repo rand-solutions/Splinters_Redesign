@@ -1,0 +1,16 @@
+<?php
+$translate = $this->plugin('translate');
+$escape = $this->plugin('escapeHtml');
+?>
+<?php if ($prevPage || $nextPage): ?>
+<nav class="site-page-pagination" aria-label="<?php echo $this->escapeHtmlAttr($translate('Previous and next pages')); ?>">
+    <div class="wrap">
+        <?php if ($prevPage): ?>
+        <a class="previous" rel="prev" href="<?php echo $escape($prevPage->siteUrl()); ?>"><span><?php echo $escape($translate('Prev')); ?></span> <?php echo $escape($prevPage->title()); ?></a>
+        <?php endif; ?>
+        <?php if ($nextPage): ?>
+        <a class="next" rel="next" href="<?php echo $escape($nextPage->siteUrl()); ?>"><span><?php echo $escape($translate('Next')); ?></span> <?php echo $escape($nextPage->title()); ?></a>
+        <?php endif; ?>
+    </div>
+</nav>
+<?php endif; ?>

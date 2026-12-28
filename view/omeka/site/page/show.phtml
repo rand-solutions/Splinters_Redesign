@@ -1,0 +1,44 @@
+<?php
+$this->headLink()->appendStylesheet($this->assetUrl('css/page-blocks.css', 'Omeka'));
+$this->htmlElement('body')->appendAttribute('class', $pageBodyClass);
+$this->pageTitle($page->title(), 0);
+$theme = $this->SplintersTheme();
+$homepage = $site->homepage();
+
+if ($homepage && $homepage->id() === $page->id()) {
+    $this->htmlElement('body')->appendAttribute('class', 'home');
+    echo $this->partial('common/splinters-home', ['page' => $page, 'site' => $site]);
+    if ($this->siteSetting('show_page_pagination', true)) {
+        echo $this->sitePagePagination();
+    }
+    return;
+}
+
+$nav = $site->publicNav();
+$activePage = $nav->findActive($nav->getContainer());
+switch ($this->siteSetting('subnav_display')) {
+    case 'show':
+        $showTabs = $this->displayNavigation;
+        break;
+    case 'hide':
+        $showTabs = false;
+        break;
+    default:
+        $showTabs = $this->displayNavigation && $activePage;
+}
+echo $this->partial('common/splinters-band', [
+    'title' => $page->title(),
+    'breadcrumbs' => $activePage && 0 !== $activePage['depth'] ? $nav->breadcrumbs()->setSeparator(' <span aria-hidden="true">/</span> ')->setLinkLast(false)->render() : null,
+    'tabs' => $showTabs ? $theme->tabs() : null,
+]);
+?>
+<div class="wrap page-body">
+    <?php $this->trigger('view.show.before'); ?>
+    <div class="blocks">
+        <?php echo $theme->withoutTitle($this->content, $page->title()); ?>
+    </div>
+    <?php $this->trigger('view.show.after'); ?>
+</div>
+<?php if ($this->siteSetting('show_page_pagination', true)): ?>
+<?php echo $this->sitePagePagination(); ?>
+<?php endif; ?>

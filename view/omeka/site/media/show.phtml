@@ -1,0 +1,27 @@
+<?php
+$item = $media->item();
+$this->headLink()->appendStylesheet($this->assetUrl('css/resource-page-blocks.css', 'Omeka'));
+$this->htmlElement('body')->appendAttribute('class', 'media resource show');
+$valueLang = $this->siteSetting('filter_locale_values') ? [$this->lang(), ''] : null;
+$title = $media->displayTitle(null, $valueLang);
+$this->pageTitle($title, 0);
+$fullWidth = $this->resourcePageBlocks($media, 'full_width_main')->getBlocks();
+$right = $this->resourcePageBlocks($media, 'right')->getBlocks();
+echo $this->partial('common/splinters-band', ['title' => $title, 'eyebrow' => $this->translate('Media')]);
+?>
+<div class="wrap page-body">
+    <p class="media-parent-item"><?php echo sprintf($this->translate('Part of %s'), $item->link($item->displayTitle(null, $valueLang))); ?></p>
+    <?php if ($fullWidth): ?>
+    <div class="full-width"><?php echo $fullWidth; ?></div>
+    <?php endif; ?>
+    <div class="resource-columns<?php echo $right ? ' has-sidebar' : ''; ?>">
+        <div class="with-sidebar">
+            <?php $this->trigger('view.show.before'); ?>
+            <?php echo $this->resourcePageBlocks($media)->getBlocks(); ?>
+            <?php $this->trigger('view.show.after'); ?>
+        </div>
+        <?php if ($right): ?>
+        <div class="sidebar right"><?php echo $right; ?></div>
+        <?php endif; ?>
+    </div>
+</div>
