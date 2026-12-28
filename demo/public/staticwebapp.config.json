@@ -1,7 +1,7 @@
 {
   "navigationFallback": {
     "rewrite": "/index.html",
-    "exclude": ["/assets/*", "/media/*", "/*.{webp,txt}"]
+    "exclude": ["/assets/*", "/media/*", "/*.webp", "/robots.txt"]
   },
   "globalHeaders": {
     "X-Robots-Tag": "noindex",
