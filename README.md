@@ -38,6 +38,8 @@ If the site had its own arrangement of blocks on item pages, check **Theme > Con
 
 There is no build step.
 
+The `demo/` folder is a separate React version of the design for showing the layout. It is not part of the theme zip.
+
 ## Licence
 
 The theme is under the GNU GPL, version 3 (`LICENSE`). Two templates are based on Cozy, by the Roy Rosenzweig Center for History and New Media. The Bricolage Grotesque font is under the SIL Open Font License (`asset/fonts/OFL.txt`).

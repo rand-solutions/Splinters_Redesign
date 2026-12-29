@@ -1,0 +1,1334 @@
+{
+"title": "Splinters Interactive Theatre Archive",
+"home": "home",
+"nav": [
+{
+"label": "Home",
+"slug": "home",
+"children": [
+{
+"label": "About Splinters",
+"slug": "aboutsplinters",
+"children": [
+{
+"label": "A potted history of Splinters",
+"slug": "history",
+"children": []
+},
+{
+"label": "Splinters in AusStage",
+"slug": "ausstage",
+"children": []
+}
+]
+},
+{
+"label": "About this site",
+"slug": "About",
+"children": [
+{
+"label": "About the collection",
+"slug": "collection",
+"children": []
+},
+{
+"label": "How the site was made",
+"slug": "Howitwasmade",
+"children": []
+},
+{
+"label": "About Omeka S",
+"slug": "aboutomekas",
+"children": []
+}
+]
+},
+{
+"label": "Mapping Splinters",
+"slug": "storymap",
+"children": []
+},
+{
+"label": "Exhibition",
+"slug": "exhibition",
+"children": [
+{
+"label": "Exhibition Opening Night",
+"slug": "opening",
+"children": []
+},
+{
+"label": "Exhibited items",
+"slug": "exhibited",
+"children": [
+{
+"label": "Exhibited posters",
+"slug": "splintersposters",
+"children": []
+},
+{
+"label": "Exhibited photos",
+"slug": "exhibitedphotos",
+"children": []
+},
+{
+"label": "Exhibition video",
+"slug": "compilation",
+"children": []
+},
+{
+"label": "Sculptures and objects",
+"slug": "sculpturesobjects",
+"children": []
+},
+{
+"label": "Notebooks and scripts",
+"slug": "notebooks",
+"children": []
+}
+]
+},
+{
+"label": "Exhibition publications",
+"slug": "exhibpub",
+"children": []
+},
+{
+"label": "Symposium & Screening",
+"slug": "symposium",
+"children": []
+},
+{
+"label": "Exhibition responses",
+"slug": "responses",
+"children": []
+}
+]
+},
+{
+"label": "Reunion season",
+"slug": "reunion",
+"children": [
+{
+"label": "The Village in Glebe Park",
+"slug": "villagevideo",
+"children": []
+},
+{
+"label": "Dirt Babylon",
+"slug": "dirtbabylon",
+"children": []
+}
+]
+},
+{
+"label": "Explore the Archive",
+"slug": "archive",
+"children": [
+{
+"label": "Video collection",
+"slug": "splintersvideo",
+"children": []
+}
+]
+},
+{
+"label": "Add Item",
+"slug": "additem",
+"children": []
+},
+{
+"label": "Appendices",
+"slug": "appendices",
+"children": [
+{
+"label": "Publications",
+"slug": "publications",
+"children": []
+},
+{
+"label": "Acknowledgements",
+"slug": "acknowledgements",
+"children": []
+}
+]
+}
+]
+}
+],
+"sets": [
+{
+"id": 14,
+"title": "Splinters press coverage"
+},
+{
+"id": 120,
+"title": "Splinters video"
+},
+{
+"id": 122,
+"title": "Splinters members"
+},
+{
+"id": 125,
+"title": "Splinters productions"
+},
+{
+"id": 126,
+"title": "Splinters Theatre: Massive Love of Risk"
+},
+{
+"id": 127,
+"title": "HMSS 0233 David Branson Papers"
+},
+{
+"id": 148,
+"title": "Splinters Posters"
+},
+{
+"id": 187,
+"title": "The Village in Glebe Park"
+},
+{
+"id": 1517,
+"title": "Splinters Photographs"
+}
+],
+"forms": [
+{
+"label": "Add a photo",
+"prompts": [
+{
+"text": "Please add a title for this resource",
+"type": "property",
+"input": "text",
+"media": null,
+"required": true
+},
+{
+"text": "Who took this image?",
+"type": "property",
+"input": "text",
+"media": null,
+"required": false
+},
+{
+"text": "Please add the date this was taken",
+"type": "property",
+"input": "text",
+"media": null,
+"required": true
+},
+{
+"text": "Click here to upload a digital image file",
+"type": "media",
+"input": null,
+"media": "upload",
+"required": true
+},
+{
+"text": "Please provide your name. This will not be displayed if you click the anonymity box below.",
+"type": "user_name",
+"input": null,
+"media": null,
+"required": true
+},
+{
+"text": "Add your email. This will not be displayed if you check the anonymity box.",
+"type": "user_email",
+"input": null,
+"media": null,
+"required": true
+},
+{
+"text": "Please describe what is shown in this image.",
+"type": "property",
+"input": "textarea",
+"media": null,
+"required": true
+}
+]
+},
+{
+"label": "Add a video",
+"prompts": [
+{
+"text": "Title",
+"type": "property",
+"input": "text",
+"media": null,
+"required": true
+},
+{
+"text": "Title",
+"type": "property",
+"input": "text",
+"media": null,
+"required": false
+},
+{
+"text": "Upload digital video file",
+"type": "media",
+"input": null,
+"media": "upload",
+"required": false
+},
+{
+"text": "Please add the date when this was taken",
+"type": "property",
+"input": "numeric:timestamp",
+"media": null,
+"required": false
+},
+{
+"text": "Please describe the content of the video",
+"type": "property",
+"input": "textarea",
+"media": null,
+"required": true
+},
+{
+"text": "Your name (if not anonymous)",
+"type": "user_name",
+"input": null,
+"media": null,
+"required": false
+},
+{
+"text": "Your email",
+"type": "user_email",
+"input": null,
+"media": null,
+"required": false
+}
+]
+}
+],
+"pages": [
+{
+"slug": "exhibition",
+"title": "Exhibition",
+"blocks": [
+{
+"type": "html",
+"html": "<p>Documentation of the 2013 exhibition <em>Splinters Theatre: Massive Love of Risk</em> at The Canbera Museum and Gallery. The material for the exhibition was drawn from the David Branson Papers HMSS-0223 at the ACT Heritage Library, selected by Gavin Findlay and Jos&eacute; Roberston..</p>\r\n"
+},
+{
+"type": "media",
+"thumbnails": true,
+"titles": false,
+"align": null,
+"attachments": [
+{
+"item": 7,
+"media": 8,
+"caption": ""
+}
+]
+}
+]
+},
+{
+"slug": "ausstage",
+"title": "Splinters in AusStage",
+"blocks": [
+{
+"type": "html",
+"html": "<p><strong>Splinters in AusStage</strong></p>\r\n\r\n<p>The AusStage Performing Arts database is an invaluable online resource that collects information on Australian live performance - mainly theatre, but encompassing musical theatre, comedy and circus. It is led by a consortium of universities, government agencies and collecting institutions and has receieved significant Australian Research Council funding since its establishment in 2001. The research has engaged with AusStage from the beginning and ensured that records for Splinters performances were as complete as feasible.</p>\r\n\r\n<p>The data structure in this website is mapped as far as possible to the AusStage ontology. The fundamental unit of the AusStage ontology is the Event - a performance or season of performance at a particular location. This is appropriate for a company like Splinters, which was constantly experimenting with the works created, often giving them new or mutiple titles over the course of a tour. The primary unit for collecting is, however, the Item. This is similar to a Resource in Austage, which is based on the Dublin Core Metadata Element Set, and includes the concept of a Collection which corresponds to an Item Set. The AusStage data catergories of Contributor, Organisation and Venue have been mapped here in a similar supporting role to create internal links.</p>\r\n\r\n<p>Various facets of the AusStage data are available via web services and APIs (Application Programming Interfaces) and the site makes some use of this: for example, the AusStage page listing of Splinters Events is embedded below. Clicking the links will take you to the AusStage website: please use your browser&#39;s Back button to return to this site.</p>\r\n"
+},
+{
+"type": "html",
+"html": "<p>\r\n\r\n</p>\r\n\r\n<p> <iframe allowfullscreen=\"allowfullscreen\" frameborder=\"0\" height=\"1800\" scrolling=\"no\" src=\"https://www.ausstage.edu.au/pages/organisation/32158#\" style=\"height: 1800px;\" width=\"1250\"></iframe></p>\r\n"
+}
+]
+},
+{
+"slug": "additem",
+"title": "Add Item",
+"blocks": [
+{
+"type": "html",
+"html": "<p><em>Add Item </em>enables any user to upload a digital image or video to add to the collection.</p>\r\n"
+},
+{
+"type": "forms"
+}
+]
+},
+{
+"slug": "archive",
+"title": "Explore the Archive",
+"blocks": [
+{
+"type": "browse",
+"limit": 12,
+"heading": "Browse by Item Set",
+"button": "Browse Item Set"
+},
+{
+"type": "html",
+"html": "<p>Clicking the <em>Browse Item Set</em> button offers a full listing of all the Items in this site by category.</p>\r\n\r\n<p><em>VIdeo Collection</em> menu item above brings up a thumbnail grid view of all the video available for vieweing on this site.</p>\r\n"
+}
+]
+},
+{
+"slug": "exegesis",
+"title": "Exegesis",
+"blocks": []
+},
+{
+"slug": "conclusion",
+"title": "Conclusion",
+"blocks": []
+},
+{
+"slug": "introduction",
+"title": "Introduction",
+"blocks": [
+{
+"type": "html",
+"html": "<p>This is some text.</p>\r\n"
+}
+]
+},
+{
+"slug": "opening",
+"title": "Exhibition Opening Night",
+"blocks": [
+{
+"type": "html",
+"html": "<p>The exhibition opening night at CMAG was shared with the <em>Head Full of Flames: Punk in the Nation&#39;s Capital</em> exhibition, opened by Centenary of Canberra Creative Director Robyn Archer and ACT Minister for the Arts Joy Burch. The Punk exhibition was an appropriate counterpoint the the Splinters show, being two facets of the strong DIY ethos of Canberra&#39;s subcultures of the 1980s. The combination of the two made for the largest ever opening at CMAG. The bar was drunk dry very early, and some of the old punks were less than patient at the length of the speeches, especially given neither exhibition curator was given the oppportunity to speak at the official proceedings.</p>\r\n\r\n<p>The first video shows a panorama of the gallery just before the opening night, as final touches were made to the <em>Shrine</em> installation with the CMAG Exhibition team leader, Mark Bayly. The second video is the performance element for the opening I devised with former Splinters members Dawn Gardiner, Kate MacNamara and Sarah McMurray (formerly Snell), with Victoria Lees, who created the black coffin, and the Brass Knuckle Brass Band. The text of the speech is below. The documentary footage was captured by Emily Hungerford.</p>\r\n"
+},
+{
+"type": "media",
+"thumbnails": false,
+"titles": true,
+"align": "left",
+"attachments": [
+{
+"item": 172,
+"media": 173,
+"caption": ""
+},
+{
+"item": 181,
+"media": 182,
+"caption": ""
+}
+]
+},
+{
+"type": "html",
+"html": "<h4>Shrine speech</h4>\r\n\r\n<address>1.&nbsp; Dawn</address>\r\n\r\n<address>We acknowledge history, vandalise the present, and aspire to the future</address>\r\n\r\n<address>Crime is art, theatre is crime, and we live on to enact change.</address>\r\n\r\n<address>&nbsp;</address>\r\n\r\n<address>2.&nbsp; Dimi</address>\r\n\r\n<address>We performed 24 hours a day.</address>\r\n\r\n<address>We set down our conventions and then we broke them.</address>\r\n\r\n<address>We were energetically producing these breathtaking switches of thought.</address>\r\n\r\n<address>&nbsp;</address>\r\n\r\n<address>3.&nbsp; Sarah</address>\r\n\r\n<address>We ask nothing from the rest of society more than a glance.</address>\r\n\r\n<address>Splinters acknowledged no boundaries other than the physical.</address>\r\n\r\n<address>&nbsp;</address>\r\n\r\n<address>4.&nbsp; Dawn</address>\r\n\r\n<address>We rely on affecting the heart, persist in believing in all that is most human.</address>\r\n\r\n<address>We love rituals, archetypes, magical possibilities, love, pain, poetry, passion, the vital and intense things.</address>\r\n\r\n<address>We detest noble sentiments.</address>\r\n\r\n<address>&nbsp;</address>\r\n\r\n<address>5.&nbsp; Dimi</address>\r\n\r\n<address>Theatre is a voice - for which humanity can continue to measure itself.</address>\r\n\r\n<address>We are the stars of our own movie.</address>\r\n\r\n<address>We pushed the&nbsp;limited, the edge, the envelope.</address>\r\n\r\n<address>&nbsp;</address>\r\n\r\n<address>6.&nbsp; Sarah</address>\r\n\r\n<address>David Branson</address>\r\n\r\n<address>Phillip Crotty</address>\r\n\r\n<address>David Callahan</address>\r\n\r\n<address>Natasha Grishin</address>\r\n\r\n<address>Melanie Van den Huevel</address>\r\n\r\n<address>This exhibition is in your honour and your name.</address>\r\n\r\n<address>&nbsp;</address>\r\n\r\n<address>7.&nbsp; Dawn</address>\r\n\r\n<address>this time will come and pass with the tides</address>\r\n\r\n<address>leaving its reflection in the sky</address>\r\n\r\n<address>we close our eyes</address>\r\n\r\n<address>fasten our wings</address>\r\n\r\n<address>and follow the scent of the wind.</address>\r\n"
+}
+]
+},
+{
+"slug": "compilation",
+"title": "Exhibition video",
+"blocks": [
+{
+"type": "html",
+"html": "<p>Video displayed on four monitors at the exhibition: a slidehow made for the exhibition by Katherine Pepper of her photographs of the company (see Exhibited Photos); WIN News footage of Flowers of Gold (1993); Machine War by Luhsun Tan (1992); and a compilation made by Carl Looper of Splinters performances (1996).</p>\r\n"
+},
+{
+"type": "media",
+"thumbnails": false,
+"titles": true,
+"align": null,
+"attachments": [
+{
+"item": 176,
+"media": 178,
+"caption": ""
+},
+{
+"item": 174,
+"media": 175,
+"caption": ""
+},
+{
+"item": 179,
+"media": 180,
+"caption": ""
+}
+]
+}
+]
+},
+{
+"slug": "symposium",
+"title": "Symposium & Screening",
+"blocks": [
+{
+"type": "html",
+"html": "<p>The symposium was convened in Canberra Museum and Gallery Theatrette on 2 November 2013. Chair is Helen Musa. Panelists Frank McKone, Geoff Hinchliffe, Gavin Findlay, Joel Swadling, Patrick Troy, Renald Navilly.</p>\r\n\r\n<p>The 2-hour complilation reel of footage of Splinters performances was screened in the Theatrette on 19 October and 6 November 2013.</p>\r\n"
+},
+{
+"type": "media",
+"thumbnails": false,
+"titles": true,
+"align": null,
+"attachments": [
+{
+"item": 137,
+"media": 145,
+"caption": ""
+},
+{
+"item": 132,
+"media": 133,
+"caption": ""
+}
+]
+}
+]
+},
+{
+"slug": "responses",
+"title": "Exhibition responses",
+"blocks": [
+{
+"type": "media",
+"thumbnails": false,
+"titles": true,
+"align": null,
+"attachments": [
+{
+"item": 1460,
+"media": 1461,
+"caption": ""
+},
+{
+"item": 1462,
+"media": 1463,
+"caption": ""
+}
+]
+}
+]
+},
+{
+"slug": "exhibpub",
+"title": "Exhibition publications",
+"blocks": [
+{
+"type": "media",
+"thumbnails": true,
+"titles": true,
+"align": null,
+"attachments": [
+{
+"item": 140,
+"media": 141,
+"caption": ""
+},
+{
+"item": 142,
+"media": null,
+"caption": ""
+},
+{
+"item": 7,
+"media": null,
+"caption": ""
+},
+{
+"item": 5,
+"media": null,
+"caption": ""
+}
+]
+}
+]
+},
+{
+"slug": "collection",
+"title": "About the collection",
+"blocks": [
+{
+"type": "html",
+"html": "<p>The majority of the physical objects and Splinters documentary video represented are drawn from the David Branson Papers HMSS 0233 held at the ACT Heritage Library. It consists of business files, scripts, posters, press cuttings, video and audio tapes and other ephemera collected by the late David Branson. It was arranged and described in 2010 by Joel Swadling and together we facilitated its donation by David&#39;s mother Margaret Hunt to the ACT Heritage Library. Further additions to HMSS 0223 were made over time through donations by David&#39;s partner Louise Morris, Jose Robertson, Patrick Troy, Stuart Vaskess and Pauline Cady.</p>\r\n\r\n<p>An ACT Heritage Grant was secured in 2011 to digitise the 81 video cassettes in the original donation. The video cassettes were cleaned and digitised to archival standards&nbsp;by Damsmart! in Canberra using a SAMMA unit , which output an archival JPEG200 file, a DV25 file and a WMV file for each cassette, as well as XML files of process metadata. The ACT Heritage Library did not have facilities to archivally store digital media, so arrangements were made to upload the files to the ANU Data Commons. The DV25 format became obsolete during the course of the research and therefore these working files were transcoded to the H.264 format, which had become the standard for online video streaming. Video cassettes subsequently donated were digitised by Craig Brown to MPEG-2 format on DVD-ROM and then transcoded these to H.264 MPEG-4 files which were also uploaded to the Data Commons.</p>\r\n\r\n<p>In 2012, the opportunity of creating a Splinters exhibition arose. I sought the assistance of early Splinters member Jose Robertson,&nbsp; a curator with experience in digital collections. In preparation we photographed most of the visual materials in the collection, such as posters and notebooks. These photos were taken quickly as an <em>aide memoire </em>with no intent to display them. In the absence of further resources, however, these photos have been used here: hence the occasional instrusion of a hand in some of the photos.</p>\r\n\r\n<p>Since the creation of HMSS 0233, digital video and photos, texts, correspondence and other items documenting the Splinters exhibition and various events produced were added. These have been stored on a number of platforms, including Wordpress, YouTube, Flickr and Facebook. Concurrently I have collected other records of Splinters available online.</p>\r\n"
+},
+{
+"type": "html",
+"html": "<p><strong>Link to the <a href=\"https://www.library.act.gov.au/find/history/search/Manuscript_Collections/David_Branson\">David Branson Papers HMSS0233</a> landing page at the ACT Heritage Library website.</strong></p>\r\n"
+}
+]
+},
+{
+"slug": "aboutomekas",
+"title": "About Omeka S",
+"blocks": [
+{
+"type": "html",
+"html": "<div><a href=\"https://omeka.org/s/\">Omeka S is an open-source web publication system</a> designed for collecting institutions. It is designed to create a local network of independently curated exhibits sharing a collaboratively built pool of items and their metadata, although this installation is only being used for one pool of items.</div>\r\n\r\n<div>&nbsp;</div>\r\n\r\n<div>A major feature and attraction of Omeka S is its powerful built-in metadata tools that enable researchers and collection managers to design the layout of metadata fields as suits their collections and to add metadata using standard ontologies such as Dublin Core. When published the website contents are readable by bibliographic web tools, and therefore discoverable and searchable by other researchers. Contents can also be shared and embedded on other sites.</div>\r\n\r\n<div>&nbsp;</div>\r\n\r\n<div><b>Resources</b></div>\r\n\r\n<div>The main components of an Omeka S collection are:</div>\r\n\r\n<ul>\r\n\t<li>\r\n\t<div>Items</div>\r\n\t</li>\r\n\t<li>\r\n\t<div>Items Sets</div>\r\n\t</li>\r\n\t<li>\r\n\t<div>Media</div>\r\n\t</li>\r\n\t<li>\r\n\t<div>Vocabularies</div>\r\n\t</li>\r\n\t<li>\r\n\t<div>Resource Templates</div>\r\n\t</li>\r\n</ul>\r\n\r\n<div><b>Items</b></div>\r\n\r\n<div>Items are objects with associated metadata, which are the building blocks of the collection. They can be uploaded, embedded from online sources, or imported from other collections using tools such as Zotero. Omeka S includes pre-defined Item Types called Classes, suitable for cultural heritage collections.</div>\r\n\r\n<div>&nbsp;</div>\r\n\r\n<div><b>Item Sets</b></div>\r\n\r\n<div>In Omeka S, Item Sets are an aggregation of Items to help organise the collection. An Item can belong to multiple Item Sets.</div>\r\n\r\n<div>&nbsp;</div>\r\n\r\n<div><b>Media</b></div>\r\n\r\n<div>Media are digital media files such as video and image files. These can be digitised versions of physical objects, or born-digital objects. In this collection, digitised versions of physical objects, including digitised versions of analog video, are classified as objects in their own right. Media files must be described as an Item before they can be added to Omeka S.</div>\r\n\r\n<div>&nbsp;</div>\r\n\r\n<div><b>Property</b></div>\r\n\r\n<div>A defined type of metadata used to describe a facet of an Item.</div>\r\n\r\n<div>&nbsp;</div>\r\n\r\n<div><b>Vocabularies</b></div>\r\n\r\n<div>Vocabularies are collections of published RDF metadata Classes and Properties for describing Resources. Omeka also has a module called Custom Vocab that allows the creation of controlled vocabulary lists for a Property in a Resource Template. This is used to provided further levels of classification by making the user entering data to select from a defined list when entering metadata.</div>\r\n\r\n<div>&nbsp;</div>\r\n\r\n<div><b>Resource Templates</b></div>\r\n\r\n<div>A set of pre-defined Properties for different Item Types, optionally with a Class to guide Item creation and the interpretation of Properties.</div>\r\n"
+}
+]
+},
+{
+"slug": "reunion",
+"title": "Reunion season",
+"blocks": [
+{
+"type": "media",
+"thumbnails": false,
+"titles": true,
+"align": "right",
+"attachments": [
+{
+"item": 260,
+"media": 261,
+"caption": ""
+}
+]
+},
+{
+"type": "html",
+"html": "<p><strong>Reunion - The Village in Glebe Park and <em>Dirt Babylo</em></strong><em>n</em></p>\r\n\r\n<p>A major part of the research involved bringing Splinters members back together and creating a performance. The 2013 Centenary of Canberra celebrations provided the opportunity. Centenary Creative Director Robyn Archer agreed to engage The Village Festival, co-directed by Splinters mainstay Stuart Vaskess, to appear in Glebe Park, Canberra in March 2013. As a centrepiece of the production, I produced and performed in the work created collaboratively with former Splinters members and Village artists titled <em>Dirt Babylon</em> and presented on two consecutive nights.</p>\r\n\r\n<p>The success of this project and the vibrancy of the Splinters cultural heritage is demonstrated by the commission of a return Canberra season by The Village Festival by the ACT Government to createe the first <em>Floriade Fringe</em> in Haig Park in 2017.</p>\r\n"
+},
+{
+"type": "html",
+"html": "<p>David Burke captured these images of The Village. Below that is a short documentary video produced by media students at the University of Canberra.</p>\r\n"
+},
+{
+"type": "album",
+"title": "The Village at Glebe Park 2013",
+"author": "Orangedrummaboy",
+"href": "https://www.flickr.com/photos/cit_thmc/sets/72157633081734383",
+"image": "https://live.staticflickr.com/8383/8587689795_b52e8e55d5_b.jpg"
+},
+{
+"type": "media",
+"thumbnails": false,
+"titles": true,
+"align": null,
+"attachments": [
+{
+"item": 256,
+"media": 262,
+"caption": ""
+}
+]
+}
+]
+},
+{
+"slug": "villagevideo",
+"title": "The Village in Glebe Park",
+"blocks": [
+{
+"type": "html",
+"html": "<p>There were several sources of documentary video for The Village in Glebe Park. A team of students from the University of Canberra made a short documentary; staff and students from the Canberra Instutute of Technology filmed vox pops as well as documenting performances other than Dirt Babylon</p>\r\n"
+},
+{
+"type": "media",
+"thumbnails": false,
+"titles": true,
+"align": null,
+"attachments": [
+{
+"item": 256,
+"media": null,
+"caption": ""
+}
+]
+}
+]
+},
+{
+"slug": "dirtbabylon",
+"title": "Dirt Babylon",
+"blocks": [
+{
+"type": "html",
+"html": "<p><strong>Dirt Babylon</strong> was a special production by The Village collective and former Splinters members at The Village in Glebe Park for the Centenary of Canberra, on the evenings of <strong>Friday 22 and Saturday 23 March 2013 at 8pm</strong>. Directed by Rebecca Rutter with Ian Pidd, produced by Gavin Findlay and Stuart Vaskess. It was a collaboration in classic Splinters style encompassing the whole Village with contributions from Louise Morris, Tim Wood, Kate MacNamara, Dawn Gardiner, Khail Jureidini, Brian Hincksman, Serena Kershaw, Melissa Edwards, Ben Keaney, Gerald Keaney, Greg Raymond, Gemma Clare, Sara Vancea, Lindsay Dunbar, Phil Moriarty, Renald Navilly and Patrick Troy, Peat Moss, Gordo, Caitlin Lander, Lindsay Heffernan, Cody Anderson, Simone Penkethman, Jack Dallwitz, Reggae, David Burke, the Rat Patrol, Slinky &amp; Snudis, and students from Hawker College coached by Maria Kelliher.</p>\r\n"
+},
+{
+"type": "html",
+"html": "<p>Photographer Martin Ollman captured this evocative set of photos of an evening of Dirt Babylon performance. Below that is footage of some of the performance captured by a team students at the Canberra Institute of Technology led by John Frolich, which also assisted with audio visual production for The Village overall.&nbsp;Further below are photographs of <em>Dirt Babylon</em> taken by Rebecca Rutter, from her Fizzy Fingers website. Scroll down for several evocative images.</p>\r\n"
+},
+{
+"type": "album",
+"title": "The Village in Glebe Park",
+"author": "martin ollman",
+"href": "https://www.flickr.com/photos/buglogic/sets/72157633061381757",
+"image": "https://live.staticflickr.com/8099/8580554855_79abeb3d94_b.jpg"
+},
+{
+"type": "media",
+"thumbnails": false,
+"titles": true,
+"align": null,
+"attachments": [
+{
+"item": 1067,
+"media": null,
+"caption": ""
+},
+{
+"item": 1065,
+"media": null,
+"caption": ""
+}
+]
+},
+{
+"type": "html",
+"html": "<p>\r\n\r\n</p>\r\n\r\n<p> <iframe allowfullscreen=\"allowfullscreen\" frameborder=\"0\" height=\"1800\" scrolling=\"yes\" src=\"https://www.fizzyfingers.com.au/splinters-village\" style=\"height: 1800px;\" width=\"1250\"></iframe></p>\r\n"
+}
+]
+},
+{
+"slug": "Howitwasmade",
+"title": "How the site was made",
+"blocks": [
+{
+"type": "html",
+"html": "<p>The foundation of this archive is digitised versions of artefacts in the David Branson Papers HMSS 0233, in the ACT Heritage Library, comprising:</p>\r\n\r\n<ul>\r\n\t<li>\r\n\t<div>Video of performance, rehearsals, behind-the-scenes, and promotional material</div>\r\n\t</li>\r\n\t<li>\r\n\t<div>Photographs</div>\r\n\t</li>\r\n\t<li>\r\n\t<div>Notebooks and documents</div>\r\n\t</li>\r\n\t<li>\r\n\t<div>Works on paper such as posters, flyers, programs and tickets</div>\r\n\t</li>\r\n\t<li>\r\n\t<div>3D objects such as sculptures and props.</div>\r\n\t</li>\r\n</ul>\r\n\r\n<div>Items have also been created here from records and digital objects held in other collections, such as:</div>\r\n\r\n<ul>\r\n\t<li>\r\n\t<div><a href=\"/page/ausstage\">AusStage records of Splinters</a> performances and contributors</div>\r\n\t</li>\r\n\t<li>\r\n\t<div>National Library of Australia Trove records that refer to Splinters.</div>\r\n\t</li>\r\n</ul>\r\n\r\n<div>The third tranche are items collected during the research:</div>\r\n\r\n<ul>\r\n\t<li>\r\n\t<div>Digital video and photographs documenting the research</div>\r\n\t</li>\r\n\t<li>\r\n\t<div>Publications associated with the research.</div>\r\n\t</li>\r\n</ul>\r\n\r\n<div>\r\n<div><strong>Ingestion</strong></div>\r\n\r\n<div>A primary aim of the research was to make this website using, where possible, free and open-source software tools and web platforms. This has been achieved, although the amount of data involved has meant that I have had to upgrade to paid premium versions of some tools. It remains entirely possible to make an online archive like this using only free software.</div>\r\n\r\n<div>&nbsp;</div>\r\n\r\n<div>Digital media files were organised on Mac Mini and MacBook Pro computers using Adobe Bridge. Editing and transcoding of video was done using Handbrake, MPEG Streamclip, and iMovie. Items have either been directly uploaded to Omeka S, or to online platforms such as YouTube and Flickr. In general, video has been loaded to YouTube due to its larger files sizes and then emdbedded using the built-in Omeka S tool. High resolution archival copies of video are stored on the ANU Data Commons.</div>\r\n\r\n<div>&nbsp;</div>\r\n\r\n<div>Bibliographic references have been gathered using Zotero, and notes compiled in Evernote.</div>\r\n</div>\r\n"
+}
+]
+},
+{
+"slug": "splintersvideo",
+"title": "Video collection",
+"blocks": [
+{
+"type": "html",
+"html": "<p>The page sllows you to browse a selection of the digitised video in the ACT Heritage Library and the video created during the research.</p>\r\n"
+},
+{
+"type": "media",
+"thumbnails": true,
+"titles": true,
+"align": null,
+"attachments": [
+{
+"item": 1067,
+"media": null,
+"caption": ""
+},
+{
+"item": 1065,
+"media": null,
+"caption": ""
+},
+{
+"item": 1027,
+"media": null,
+"caption": ""
+},
+{
+"item": 966,
+"media": null,
+"caption": ""
+},
+{
+"item": 964,
+"media": null,
+"caption": ""
+},
+{
+"item": 963,
+"media": null,
+"caption": ""
+},
+{
+"item": 962,
+"media": null,
+"caption": ""
+},
+{
+"item": 455,
+"media": null,
+"caption": ""
+},
+{
+"item": 373,
+"media": null,
+"caption": ""
+},
+{
+"item": 366,
+"media": null,
+"caption": ""
+},
+{
+"item": 365,
+"media": null,
+"caption": ""
+},
+{
+"item": 363,
+"media": null,
+"caption": ""
+},
+{
+"item": 362,
+"media": null,
+"caption": ""
+},
+{
+"item": 357,
+"media": null,
+"caption": ""
+},
+{
+"item": 352,
+"media": null,
+"caption": ""
+},
+{
+"item": 349,
+"media": null,
+"caption": ""
+},
+{
+"item": 347,
+"media": null,
+"caption": ""
+},
+{
+"item": 346,
+"media": null,
+"caption": ""
+},
+{
+"item": 345,
+"media": null,
+"caption": ""
+},
+{
+"item": 343,
+"media": null,
+"caption": ""
+},
+{
+"item": 336,
+"media": null,
+"caption": ""
+},
+{
+"item": 334,
+"media": null,
+"caption": ""
+},
+{
+"item": 333,
+"media": null,
+"caption": ""
+},
+{
+"item": 325,
+"media": null,
+"caption": ""
+},
+{
+"item": 318,
+"media": null,
+"caption": ""
+},
+{
+"item": 317,
+"media": null,
+"caption": ""
+},
+{
+"item": 312,
+"media": null,
+"caption": ""
+},
+{
+"item": 311,
+"media": null,
+"caption": ""
+},
+{
+"item": 310,
+"media": null,
+"caption": ""
+},
+{
+"item": 307,
+"media": null,
+"caption": ""
+},
+{
+"item": 306,
+"media": null,
+"caption": ""
+},
+{
+"item": 305,
+"media": null,
+"caption": ""
+},
+{
+"item": 301,
+"media": null,
+"caption": ""
+},
+{
+"item": 300,
+"media": null,
+"caption": ""
+},
+{
+"item": 298,
+"media": null,
+"caption": ""
+},
+{
+"item": 295,
+"media": null,
+"caption": ""
+},
+{
+"item": 294,
+"media": null,
+"caption": ""
+},
+{
+"item": 293,
+"media": null,
+"caption": ""
+},
+{
+"item": 289,
+"media": null,
+"caption": ""
+},
+{
+"item": 288,
+"media": null,
+"caption": ""
+},
+{
+"item": 285,
+"media": null,
+"caption": ""
+},
+{
+"item": 284,
+"media": null,
+"caption": ""
+},
+{
+"item": 283,
+"media": null,
+"caption": ""
+},
+{
+"item": 282,
+"media": null,
+"caption": ""
+},
+{
+"item": 280,
+"media": null,
+"caption": ""
+},
+{
+"item": 276,
+"media": null,
+"caption": ""
+},
+{
+"item": 272,
+"media": null,
+"caption": ""
+},
+{
+"item": 271,
+"media": null,
+"caption": ""
+},
+{
+"item": 270,
+"media": null,
+"caption": ""
+}
+]
+}
+]
+},
+{
+"slug": "splintersposters",
+"title": "Exhibited posters",
+"blocks": [
+{
+"type": "html",
+"html": "<dl>\r\n\t<dt><span class=\"value-content\">One of the features of Splinters, and one of the most tangible reminders of the creative power of the company, are the many vivid posters made for productions. Most of the early, hand-drawn posters were by Stuart Vaskess, with his distinctive grungy, haunting cartoon style that was essentially the company&rsquo;s trademark. The presence in the company of a number graduates of the Canberra School of Art meant that as Vaskess&rsquo;s focus moved to building props and sculptures there were many keen to take up the design job, making fine innovative use of screen-print and pre-digital offset printing techniques and early use of graphic design software. The styles and images are as startling, and varied as the company&rsquo;s theatrical output.</span></dt>\r\n</dl>\r\n"
+},
+{
+"type": "media",
+"thumbnails": false,
+"titles": true,
+"align": null,
+"attachments": [
+{
+"item": 1551,
+"media": 1552,
+"caption": ""
+},
+{
+"item": 409,
+"media": null,
+"caption": ""
+},
+{
+"item": 418,
+"media": null,
+"caption": ""
+},
+{
+"item": 403,
+"media": null,
+"caption": ""
+},
+{
+"item": 404,
+"media": null,
+"caption": ""
+},
+{
+"item": 400,
+"media": null,
+"caption": ""
+},
+{
+"item": 1549,
+"media": null,
+"caption": ""
+},
+{
+"item": 467,
+"media": null,
+"caption": ""
+},
+{
+"item": 1547,
+"media": 1548,
+"caption": ""
+},
+{
+"item": 397,
+"media": null,
+"caption": ""
+},
+{
+"item": 401,
+"media": null,
+"caption": ""
+},
+{
+"item": 398,
+"media": null,
+"caption": ""
+},
+{
+"item": 448,
+"media": null,
+"caption": ""
+},
+{
+"item": 1553,
+"media": 1554,
+"caption": ""
+}
+]
+},
+{
+"type": "media",
+"thumbnails": false,
+"titles": true,
+"align": null,
+"attachments": [
+{
+"item": 149,
+"media": 1558,
+"caption": ""
+}
+]
+}
+]
+},
+{
+"slug": "aboutsplinters",
+"title": "About Splinters",
+"blocks": [
+{
+"type": "html",
+"html": "<div>\r\n<div>Splinters Theatre of Spectacle, also known as Splinters Inc. or simply Splinters was a most remarkable truly home-grown Canberra artistic venture. Renowned for large outdoor spectacles, site-specific performance and transgressive, cutting edge theatre between 1985 and 1998 Splinters produced more than 20 works that played at theatres and festivals around the country and provided a springboard for many individual artists and successful companies. Founded by David Branson, Patrick Troy, Ross Cameron and John Utans, Splinters was one of a wave of significant experimental performance companies that arose around Australia in the 1980s and introduced new collaborative, cross-art form approaches making use of any and all artistic media and techniques.</div>\r\n\r\n<div>&nbsp;</div>\r\n\r\n<div>Splinters began as an anarchist collective but even as it became professionalised, retained an open structure: well over 1000 people performed with the company over the years, including hundreds of young performers fostered by Splinters members working as tutors with Canberra Youth Theatre. Several key members trained at the Canberra School of Art and musicians in the group played in well known Canberra bands. Splinters ran regular cabaret style events in pubs and later established the School for Performance Investigation and Training (SPIT).</div>\r\n\r\n<div>&nbsp;</div>\r\n\r\n<div>As this archive shows, the impact and spirit of Splinters can still be discerned in Canberra, even though almost all its key members have left to pursue careers elsewhere. Companies and artists that had their origins in Splinters include Snuff Puppets, Red Cabbage Collective, The Village Festival, Temple State/Spectacle Art Inc., Mikelangelo and the Black Sea Gentlemen, CIA, ODD Productions and Triclops International.</div>\r\n\r\n<div>&nbsp;</div>\r\n\r\n<div>The creation of the <a href=\"https://www.library.act.gov.au/find/history/search/Manuscript_Collections/David_Branson\">David Branson Papers (HMSS0233)</a> collection at the ACT Heritage Library in 2010 by Joel Swadling and Gavin Findlay created a unique opportunity to make the work of Splinters accessible for study, and enable an assessment of the cultural heritage created by its theatre practice and to reconnect it to the ongoing cultural life of the city.</div>\r\n\r\n<div>&nbsp;</div>\r\n\r\n<div>There are Wikipedia pages about <a href=\"https://en.wikipedia.org/wiki/Splinters_Theatre_of_Spectacle\">Splinters</a> and <a href=\"https://en.wikipedia.org/wiki/David_Branson\">David Branson</a>.</div>\r\n</div>\r\n"
+}
+]
+},
+{
+"slug": "exhibited",
+"title": "Exhibited items",
+"blocks": [
+{
+"type": "html",
+"html": "<p>The exhibition was curated in partnership with Jos&eacute; Roberston, an early member of Splinters who has worked as a curator at the National Gallery of Australia, managed multimedia at the National Gallery of Australia, and was Head of Digital Programmes at the National Portrait Gallery in London. We selected a range of items from the collection at the ACT Heritage Library, and solicited a number of items from private collections, such as the sculptures by Stuart Vaskess and Adam Herbst, the Blood Dress by Penelope Sands and Pauline Cady, the puppets from Andy Freer, and some of the late David Branon&#39;s personal effects from his family. The final selection, arrangement and mounting of exhibits was led by Mark Bayly, Exhibition team leader at the Canberra Museum and Gallery. The exhibited works in each medium can be explored using the menu at top.</p>\r\n"
+},
+{
+"type": "media",
+"thumbnails": false,
+"titles": true,
+"align": null,
+"attachments": [
+{
+"item": 1469,
+"media": 1470,
+"caption": ""
+}
+]
+}
+]
+},
+{
+"slug": "exhibitedphotos",
+"title": "Exhibited photos",
+"blocks": [
+{
+"type": "html",
+"html": "<h4>Four large reproductions<br />\r\nFaust: the Heat of Knowledge and Utiopia/Distopia</h4>\r\n\r\n<p>These high-resolution images were selected by &lsquo;pling as among their favourite Splinters images. Photographer &lsquo;pling was a true treasure of Canberra&rsquo;s cultural life &ndash; he would be seen without fail at plays, concerts, exhibition openings &ndash; everywhere! Having made his start snapping music gigs, &lsquo;pling was naturally drawn to the rock and roll atmosphere and pyrotechnics of Splinters spectacles, which were the first of his many thousands of theatre photos. The use of fire as well as spectacular light sculpture and installations by Clint Hurrell and others in dramatically low light conditions proved to be magnetic for photographers.</p>\r\n"
+},
+{
+"type": "album",
+"title": "'pling",
+"author": "Gavin Findlay",
+"href": "https://www.flickr.com/photos/tonebuddha/sets/72177720323379401",
+"image": "https://live.staticflickr.com/65535/54285898593_cd8c32926a_b.jpg"
+},
+{
+"type": "html",
+"html": "<h4>Mysteries 1996<br />\r\nPhotos: Robert Ern-Yang Guth</h4>\r\n\r\n<p>From the set of the production by Splinters of Mysteries by Nobel Prize-winning Norwegian author Knut Hamsen, this was the last production in the old Playhouse before it was rebuilt. This show was arguably the high-water mark of Splinters&rsquo; less frequent but well-received conventional drama productions. It showcased the consummate acting skills of David Branson and the direction of Patrick Troy, who had gradually moved into the director&rsquo;s role from the mid-1990s, as the company gained national recognition and higher levels of funding support from the Australia Council and ACT Government. Around this time, Troy&rsquo;s work was recognised by the award of an Artistic Associate fellowship with the Sydney Theatre Company. Mysteries also marked the first appearance at the Canberra Theatre of work by Imogen Keen, who has gone on to become the ACT&rsquo;s leading theatre designer. The participation of noted actor and performance artist Nigel Kellaway, formerly of the Sydney Front, is indicative of the high regard in which Splinters was held by practitioners of Australian experimental theatre. Along with this production, Splinters was commissioned by then Director of the Canberra Theatre Centre, Malcolm Leach, to produce the closing ceremony for the soon to be demolished Playhouse.</p>\r\n"
+},
+{
+"type": "album",
+"title": "Mysteries",
+"author": "Gavin Findlay",
+"href": "https://www.flickr.com/photos/tonebuddha/sets/72177720323377325",
+"image": "https://live.staticflickr.com/65535/54284764887_32c35a9e54_b.jpg"
+},
+{
+"type": "html",
+"html": "<h4>Splinters Theatre Spectacle</h4>\r\n\r\n<h4>Katherine Pepper 2013</h4>\r\n\r\n<h4>Video photo sequence</h4>\r\n\r\n<p>The still images in this film sequence were made by Katherine Pepper. They represent her involvement with Splinters Theatre Company from 1986 to the mid 1990&#39;s. The&nbsp;images were selected by Katherine Pepper from a larger archive of material to show some of the performances and the&nbsp;people who worked on shows in Canberra, Sydney,&nbsp;Adelaide, and&nbsp;Melbourne. The images here&nbsp;are made from slide transparencies using analogue camera equipment. It is not possible to include everyone who contributed much to the Company over this time and the made Splinters possible, therefore this&nbsp;sequence is only a taste of those involved but is testimony of everyone&rsquo;s efforts.<span style=\"font-size:12pt\"><span style=\"font-family:&quot;Times New Roman&quot;,serif\"> </span></span></p>\r\n\r\n<p>&nbsp;</p>\r\n"
+},
+{
+"type": "media",
+"thumbnails": false,
+"titles": true,
+"align": null,
+"attachments": [
+{
+"item": 130,
+"media": 131,
+"caption": ""
+}
+]
+}
+]
+},
+{
+"slug": "sculpturesobjects",
+"title": "Sculptures and objects",
+"blocks": [
+{
+"type": "html",
+"html": "<h4><strong><em>Granny and Skully puppets</em></strong><br />\r\nAndy Freer 1990<br />\r\nMixed media</h4>\r\n\r\n<p>These giant puppets made by Andy Freer first made their appearance at the Splinters performance Mutter Courage for the 1990 National Playwrights Conference, at the Union Forecourt of the Australian National University. Basing their production on a loose reading of Bertolt Brecht&rsquo;s classic, in trademark Splinters style, the group parodied the conventions of realist theatre and the expectations of Australian middle class theatre-going audiences by contrasting these concerns with the fearsome intensity of pre-war Europe. The huge, menacing puppets with human operators within were at once figures of ridicule as well as symbols for archetypal aspects of humanity, putting the audience off guard before dragging them into a chaotic, fiery bacchanal, which became a Splinters trademark.</p>\r\n\r\n<p>These original puppets went on the play a major part in Splinters shows in 1991 and 1992, before Freer and fellow puppeteers Pauline Cady and Simon Terrill decided to pursue their ambitions as an independent company in Melbourne. Snuff Puppets has gone on to be one of the most successful companies that derived from the Splinters milieu, winning multiple awards and touring regularly around Australia and internationally.</p>\r\n"
+},
+{
+"type": "media",
+"thumbnails": false,
+"titles": true,
+"align": null,
+"attachments": [
+{
+"item": 1383,
+"media": null,
+"caption": ""
+},
+{
+"item": 614,
+"media": 1428,
+"caption": ""
+}
+]
+},
+{
+"type": "html",
+"html": "<h4><em>Blood&nbsp; Dress</em></h4>\r\n\r\n<h4>Penny Sands and Pauline Cady 1991</h4>\r\n\r\n<p>The Blood Dress was worn by key early Splinters member Pauline Cady for her mesmerising soliloquy in the production <em>Winter of the Rutting Moon</em>&nbsp;at the Performance Space, Sydney 1991, variously titled Whirled on a Fatal Floor and Roading Home to Aunty &ndash; Splinters productions were regularly reworked and retitled for different locations. The speech draws from the image of the Siren in Coleridge&rsquo;s The Rime of the Ancient Mariner, but was inverted to become a powerful feminist examination of the desiring body. As Pauline spoke, the dress flowed out across the floor like a pool of blood and drawn in again..</p>\r\n"
+},
+{
+"type": "media",
+"thumbnails": false,
+"titles": true,
+"align": null,
+"attachments": [
+{
+"item": 1386,
+"media": null,
+"caption": ""
+},
+{
+"item": 1559,
+"media": 1560,
+"caption": ""
+}
+]
+},
+{
+"type": "html",
+"html": "<h4>Trike and Cannon</h4>\r\n\r\n<h4>Adam Herbst and Stuart Vaskess c.1990</h4>\r\n\r\n<p>A striking feature of many Splinters performances were large chariots and tricycles made by Stuart Vaskess and Adam Herbst. They were ridden or pushed by groups of performers as centrepieces of ceremonial processions, or crashed together as part of the notorious <em>Machine War</em> segment which formed the climax of several productions during 1992-93. Most notable of these were <em>Guardians of the Concourse</em>, commissioned by Robyn Archer for the opening of the inaugural 1993 National Festival of Australian Theatre, and the commission by Chic Henry for the 1993 Summernats Street Machine Festival. The Cannon was loaded with fireworks and ignited in typically daredevil fashion. Such risk-taking in performance is simply not possible today due to increased regulation and insurance costs: injuries to performers were not uncommon but were routinely accepted as part of the job. To the company&rsquo;s knowledge, no audience members were injured during Splinters performances.</p>\r\n"
+},
+{
+"type": "media",
+"thumbnails": false,
+"titles": true,
+"align": null,
+"attachments": [
+{
+"item": 1471,
+"media": 1472,
+"caption": ""
+},
+{
+"item": 1473,
+"media": 1474,
+"caption": ""
+}
+]
+}
+]
+},
+{
+"slug": "storymap",
+"title": "Mapping Splinters",
+"blocks": [
+{
+"type": "html",
+"html": "<h1>Mapping Splinters</h1>\r\n"
+},
+{
+"type": "html",
+"html": "<p><big><small>This &quot;storymap&quot; of major Splinters productions provides context by showing the physical location and promixity of performances. Splinters was a noted exponent of &#39;site-specific&#39; theatre created in response to the venues, which included a multi-story car park, an old gaol, an island, a hedge maze, a quarry, a seamans&#39; mission, pubs and clubs, as well as theatres, sheds, galleries and halls. The work was deeply engaged with its cultural landscape of built and natural heritage.</small></big></p>\r\n"
+},
+{
+"type": "map"
+}
+]
+},
+{
+"slug": "history",
+"title": "A potted history of Splinters",
+"blocks": [
+{
+"type": "html",
+"html": "<p data-pm-slice=\"1 1 []\">Written and presented by Patrick Troy at the opening of the Splinters exhibition in 2013. The links in the text below were added by Sarah Moss, who published this speech online.</p>\r\n\r\n<p data-pm-slice=\"1 1 []\"><em>At its best Splinters Theatre of Spectacle was a forum for ideas, for experiments, and artworks working primarily in performance and the theatre arts where there were many avenues for exploration.</em></p>\r\n\r\n<p><em><a href=\"http://en.wikipedia.org/wiki/Splinters_Theatre_of_Spectacle\" rel=\"noopener noreferrer nofollow\">Splinters</a> focussed on visual arts through sets and props and through promotional material; in music, <a href=\"http://www.flickr.com/photos/abcopensouthcoastnsw/10030404116/in/photostream/\" rel=\"noopener noreferrer nofollow\">costume</a>, in dance, video art, and pyrotechnics and in <a href=\"https://splintersarchive.wordpress.com/productions/\" rel=\"noopener noreferrer nofollow\">performance</a> which <a href=\"https://splintersarchive.wordpress.com/about-splinters/\" rel=\"noopener noreferrer nofollow\">Splinters</a> extended out to <a href=\"http://www.flickr.com/photos/abcopensouthcoastnsw/10030537623/in/photostream/\" rel=\"noopener noreferrer nofollow\" title=\"Snuff Puppets\">Puppetry</a>, to outdoor performance, sculptural installation and also through audience interaction or &lsquo;Crowd Theory&rsquo;.&nbsp;</em></p>\r\n\r\n<p><em>This Crowd Theory was a name used for the process of moving the audience through spaces, of asking them to crawl through tunnels, look through slits, wear headsets, ride on ferries, etc. This interest originated, for Splinters, when in the first venue an audience observing one scene in front was then turned around for the next scene behind. It created an interesting tension between the audience and the performers.</em></p>\r\n\r\n<p><em>In the performance stream Splinters continued a practice of professional development and conducted classes to further develop the skills of the ensemble, finding experts from fields as diverse as Martial Arts &amp; Fencing, through Gymnastics and Commedia del Arte, to Harmonic Chanting.&nbsp;</em></p>\r\n\r\n<p><em>Some of the teachers engaged were Renald Navarro, <a href=\"http://trove.nla.gov.au/work/34753723\" rel=\"noopener noreferrer nofollow\">Cheryl Heazlewood</a>, <a href=\"http://www.australiacouncil.gov.au/events/marketingsummit/marketing_summit_2010/presenters2/presenters_details/stephen_champion\" rel=\"noopener noreferrer nofollow\" title=\"Stephen Champion\">Stephen Champion</a>, <a href=\"http://en.wikipedia.org/wiki/Nico_Lathouris\" rel=\"noopener noreferrer nofollow\" title=\"Nico Lathouris\">Nico Lathouris</a>, and <a href=\"http://www.nigelkellaway.com\" rel=\"noopener noreferrer nofollow\">Nigel Kellaway</a>.&nbsp;Some of these teachers also entered into a deeper relationship with Splinters, actually working on shows and designing the works.&nbsp;</em></p>\r\n\r\n<p><em>Additionally a number of the <a href=\"https://splintersarchive.wordpress.com/people/\" rel=\"noopener noreferrer nofollow\">artists</a> that joined in Splinters&rsquo; shows interstate travelled back to Canberra to make work. These were often sophisticated and experienced performance artists : <a href=\"http://www.victoriaspencecelebrant.com\" rel=\"noopener noreferrer nofollow\">Victoria Spence</a>, <a href=\"http://www.pramfactory.com/memoirsfolder/McHenry-Jai.html\" rel=\"noopener noreferrer nofollow\">Jai McHenry</a>, Tod Smart, Mar Bucknell, <a href=\"http://www.youtube.com/watch?v=kfpRs6jBZZE\" rel=\"noopener noreferrer nofollow\">Khalil Juredini</a>&nbsp;and Sarah Glezer to name a few.&nbsp;</em></p>\r\n\r\n<p><em>Because of the often isolated nature of Canberra artistic life this injection of interesting performers and tutors was instrumental to the continued growth of a company like Splinters.</em></p>\r\n\r\n<p><em>I say isolated but the 1980s in Canberra was a stimulating time, bands and <a href=\"https://splintersarchive.wordpress.com/posters/\" rel=\"noopener noreferrer nofollow\">shows</a> were regular: The Cock and Bull Bar at the Civic Hotel, The ANU Bar and Refectory, Caf&eacute; Boom Boom, The Performing Arts Caf&eacute;, the various theatres at Gorman House, indeed the grounds of Gorman House itself often seemed be a very stimulating place, also with Human Veins Dance Company, Meryl Tankard Company, Caf&eacute; Jax, The Pits, etc. etc were all venues of interesting performance.</em></p>\r\n\r\n<p><em>In 1985 a small group got together to discuss the potential for performance and some ideas we wanted to express. After deciding to &ldquo;put on a show&rdquo; we found a venue &ndash; the Downer Community Centre, where we could also rehearse weekly, chose a name and looked around for participants. Several students from the <a href=\"http://soa.anu.edu.au\" rel=\"noopener noreferrer nofollow\">Canberra Art School </a>were interested and brainstorming sessions commenced.</em></p>\r\n\r\n<p><em>A $500 grant from the International Youth Year fund paid for the space and scrounging for set, prop, costume materials started. This scrounging was to become an integral part of the methodology of Splinters and it is only because <a href=\"http://en.wikipedia.org/wiki/David_Branson\" rel=\"noopener noreferrer nofollow\">David Branson</a> is not here that I can say that he was not alone in being arrested late at night on a building site scavenging for junk.</em></p>\r\n\r\n<p><em>The next couple of years saw Splinters grow in confidence and scope with tours to Newcastle, Melbourne, and Perth bringing the resulting shows back to Canberra to a partisan audience. Those early shows were largely reflective of young adults concerns; self-conscious, carefree, yet serious. They infused music, dance, comedy and theatre into a heady, fun brew.</em></p>\r\n\r\n<p><em>With some bureaucratic help Splinters managed to secure the largely disused <a href=\"https://splintersarchive.wordpress.com/2013/02/28/brickworks-visit-23-feb-2013/\" rel=\"noopener noreferrer nofollow\">Old Canberra Brickworks</a> as a venue for the 1989 processional show &ldquo;<a href=\"https://splintersarchive.files.wordpress.com/2013/02/splinters-whirled-on-a-fatal-floor-1.jpg\" rel=\"noopener noreferrer nofollow\">Whirled on a Fatal Floor</a>&rdquo; It was at the Brickworks that Splinters took up a more permanent storage and workshop space. Along with an office at Gorman House the group prepared to organise more serious tours and the following five or six years saw an extraordinary output of work. I think if any of the participants look back on the sheer volume of the work they can find something to be proud of. In those shows and the people involved in making them. Literally hundreds of terrific people.</em></p>\r\n\r\n<p><em>A handful of my memories of those times include getting an exceptionally good sleep in the maximum security cells of the disused Old Adelaide Gaol; of writing scripts while camping down the coast; of travelling to Lismore to cut down a semi-trailer load of bamboo for a show on Springbank Island.&nbsp;</em></p>\r\n\r\n<p><em>Of hanging Steven Howard by his ankles nude from a tree outside a Sydney Gallery; of crossing the Nullabor with my mates; of the Sydney Opera House Spectacular (ICON) ; the forecourt of the ANU spectacular; and an explosive event in Canberra&rsquo;s Civic Square &hellip;. too many to mention.</em></p>\r\n\r\n<p><em>Among our many supporters in Canberra Peter Haynes was an invaluable advocate, and Helen Musa provided valuable critical feedback of Splinters&rsquo; work.&nbsp;But ultimately, as many collectives had found previously, a group of artists trying to form families and relationships, and build lives under conditions of zero wages is too taxing. Also many of the artistic and social experiments did not work.&nbsp;</em></p>\r\n\r\n<p><em>It would be remiss not to touch on some of the unsavoury aspects of any collective ideal. The ego and arrogance, theft and embezzlement, the drug abuse, violence, poverty and moral infamy that bedevils many groups of young adults all contributed to the demise of Splinters.</em></p>\r\n\r\n<p><em>Somewhere around 1998 the collective of idealist artists had completely dissolved. Yet many good ripples spread out and several Splinter groups split off.&nbsp;</em></p>\r\n\r\n<p><em>Groups like ODD Productions, <a href=\"http://allshookup.org/dvr/\" rel=\"noopener noreferrer nofollow\">Triclops</a>, and <a href=\"http://www.spectacleart.com/Biography.html\" rel=\"noopener noreferrer nofollow\">Temple State</a> made impressive installations and <a href=\"http://www.youtube.com/watch?v=ZydhqATkkTI&amp;list=PL6BDC8A9E907FF274&amp;index=4\" rel=\"noopener noreferrer nofollow\">Fire Sculptures</a> for Big Day Out, and dance parties across the country.&nbsp;</em></p>\r\n\r\n<p><em><a href=\"http://www.snuffpuppets.com\" rel=\"noopener noreferrer nofollow\" title=\"Snuff Puppet\">Snuff Puppets </a>focussed their energies and expanded on the puppet methods started in Garema Place and still tour them around the world.&nbsp;</em></p>\r\n\r\n<p><em>&ldquo;<a href=\"http://www.thevillagefestival.com.au\" rel=\"noopener noreferrer nofollow\">The Village</a>&rdquo; still creates environments for communities and artists to gather and display ideas and performances.</em></p>\r\n\r\n<p><em>Individual artists are currently achieving and creating in many sectors of the arts, through television, mainstage and experimental theatre, music, <a href=\"http://katherinepepper.co.uk\" rel=\"noopener noreferrer nofollow\">photography</a>, <a href=\"https://sites.google.com/site/luhsunprojects/\" rel=\"noopener noreferrer nofollow\" title=\"Lushan Tan\">visual arts</a>, the internet, and so on. The list goes on and on.</em></p>\r\n\r\n<p><em>I&rsquo;ll finish with one of the questions that I think was somewhere near the heart of the reason for the work we did. And the work that many artists do. A questing for answers to the unknown. A question that obviously remains.</em></p>\r\n\r\n<p><em>Here it is found in a quote from Lord of the Flies:<br />\r\n&ldquo;What are we going to do about the Beastie?&rdquo;</em></p>\r\n"
+}
+]
+},
+{
+"slug": "About",
+"title": "About this site",
+"blocks": [
+{
+"type": "html",
+"html": "<p>This digital archive website is a part of a thesis by creative work prepared by Gavin Findlay, PhD candidate at the Research School of Humanities and the Arts at the Australian National University in Canberra. The accompanying dissertation willk be available in the appendices in due course.</p>\r\n\r\n<p>This website demonstrates a novel approach to digital archives that addresses some well-known problems in digital theatre scholarship. The archive&#39;s data ontology reflects the creative theatre production of Splinters as an ecosystem&mdash;an assemblage of artists operating in a cultural landscape over an extended period, where interactions with places, audiences and the broader community informed new work. This creative ecosystem produced intangible cultural heritage in the form of cutural expression encoded on our memories and bodies is in ongoing dialogue with the places and spaces where the work was seen. This intagible heritage is also conveyed in the striking visial imagery of Splinters represented here in video, photos, posters and other records. An exhibition and reunion performances in 2013 acted to revitalise this intangible heritage and documentation of these events has been added to the archive.</p>\r\n\r\n<p>The overarching aim is to make digital archiving an easier and less expensive and time consuming process for artists, providing a method for smaller and experimental theatre practitioners and companies to make their own digital archives more readily. These can then be easily linked to the network of collecting institutions and become more readily findable. Using recently developed free and open-source software tools, viewers are enabled to explore the archive using frameworks that evoke a sense of place, so important to Splinters&rsquo; work, and are able to upload archival material and leave comments and tags that contribute data for further research.</p>\r\n\r\n<p>&nbsp;</p>\r\n"
+}
+]
+},
+{
+"slug": "notebooks",
+"title": "Notebooks and Scripts",
+"blocks": [
+{
+"type": "html",
+"html": "<p>Seldom did a Splinters production begin with a complete script. For the most part shows were&nbsp; devised collaboratively, often with artists bringing finished work to be inserted into a greater whole, which was bound together by an overarching &ldquo;journey&rdquo; narrative. In the earliest days, Splinters toured extensively as a small collective with anarchistic intent, to Perth, Adelaide and Melbourne. Shows were written and rewritten on the road in this hothouse environment and were very deliberately intended to provoke: one reviewer describing 1988&rsquo;s Gumboot Full of Blood as &ldquo;Too shocking&hellip; too extreme, too violent.&rdquo;<br />\r\n<br />\r\nWithin this maelstrom, however, was much sublime and beautiful. The core early members of Splinters knew well the power they were playing with and created a profound collective aesthetic. These notebooks from the early days (1986-92) contain drawings and writings that are works of art in their own right as well as documents of that remarkable era. The pages are being digitised and will in time be made available online, where they can receive their due as some of the most important manuscripts in the arc of Australian experimental theatre.</p>\r\n"
+},
+{
+"type": "media",
+"thumbnails": false,
+"titles": true,
+"align": null,
+"attachments": [
+{
+"item": 1447,
+"media": 1448,
+"caption": ""
+},
+{
+"item": 1387,
+"media": 1446,
+"caption": ""
+}
+]
+}
+]
+},
+{
+"slug": "appendices",
+"title": "Appendices",
+"blocks": []
+},
+{
+"slug": "publications",
+"title": "Publications",
+"blocks": [
+{
+"type": "html",
+"html": "<p>Two papers were published during the course of this research:</p>\r\n\r\n<ul>\r\n\t<li>Chapter in the book&nbsp;<a href=\"https://grattanstreetpress.com/books/small-data-is-beautiful/\">Small Data is Beautiful</a>, Grattan St Press 2023.</li>\r\n\t<li>Paper in <a href=\"https://search.informit.org/doi/10.3316/INFORMIT.157346625910106\">Australasian Drama Studies</a>, June 2013.</li>\r\n</ul>\r\n\r\n<p>A short movie of the production <em>Thirst... is place, Water to burn</em> was produced for the 2018 Art, Not Apart Festival in Canberra to accompnay the screening of These Heathern Dreams on the write Christopher Barnett.</p>\r\n"
+},
+{
+"type": "carousel",
+"thumbnails": true,
+"titles": true,
+"align": null,
+"attachments": [
+{
+"item": 1569,
+"media": 1570,
+"caption": "<p>Chapter in the volume <a href=\"https://grattanstreetpress.com/books/small-data-is-beautiful/\">Small Data is Beautiful</a>, Grattan St Press 2023.</p>\r\n"
+},
+{
+"item": 1571,
+"media": 1572,
+"caption": "<p>Paper in <a href=\"https://search.informit.org/doi/10.3316/INFORMIT.157346625910106\">Australasian Drama Studies</a>, June 2013.</p>\r\n"
+},
+{
+"item": 620,
+"media": 1456,
+"caption": "<p>Performance of <em>Thirst...is a place, Water to Burn</em> produced by Gavin Findlay for Art, Not Apart Festival Canberra 2018</p>\r\n"
+}
+]
+}
+]
+},
+{
+"slug": "acknowledgements",
+"title": "Acknowledgements",
+"blocks": [
+{
+"type": "html",
+"html": "<p class=\"BodyTextThesis\" style=\"text-align:justify; margin-bottom:24px\">I begin by acknowledging the traditional owners of the unceded lands of the Ngunnawal and Ngambri peoples of the Canberra region, and the Easter Kuku Yalanji people of the Daintree Coast in Far North Queensland, where this research was undertaken. I pay my respects to elders past, present and emerging and to their continuing cultures.</p>\r\n\r\n<p>I am enormously grateful to my chair Katherine Bode, principal supervisor Katrina Grant and panel advisers Kate Bowan and Kate Flaherty for their ongoing support and guidance. I am also most grateful for the support of previous supervisors Jeff Brownrigg, Paul Pickering and Glenn Roe, and advisers Sarah Miller AM and Robyn Archer AO, who also commissioned the reunion performances for the Centenary of Canberra. For the archive itself I would especially like to thank Junran Lei for her unending patience in providing technical support over so many years.</p>\r\n\r\n<p>This research would not have been possible without the generous donation to the ACT Heritage Library of the papers of the late David Branson by his mother Marget Hunt, and the work of Joel Swadling in arranging and describing the physical collection on which this research is based. Thanks also for significant donations and support to Louise Morris, Stuart Vaskess, Pauline Cady, Patrick Troy and Jos&eacute; Roberston, with special thanks to Jos&eacute; for his assistance to me in arrangement and description of Splinters material and curation of the exhibition. ACT Heritage Librarian Antoinette Buchanan gave much wonderful advice, as did Jenny Fewster and Liz Larkin at AusStage. The digitisation of the Splinters video in the ACT Heritage Library was completed with assistance from a Heritage Grant from the ACT Government. Thanks also to Craig Brown who assisted with additional digitisation.</p>\r\n\r\n<p>A huge number of people played a role in producing the exhibition and performance elements of the research, far too many to list here: a full list of thanks is available on the archive website. For the exhibition I here thank Shane Breynard, Mark Bayley and the team at the Canberra Museum and Gallery, and to all those who contributed items. For the performances I particularly thank here Suzanne Kalk, Ian Pidd, Rebecca Rutter, Gordo Jankovic and Ariane Ramsay, as well as Julian Hobba and the team at the Centenary of Canberra.</p>\r\n\r\n<p>My heartfelt thanks to the former Splinters members and comrades who gave support and encouragement, and many of whom participated in the events. You all contributed to the astonishing artistic legacy of Splinters and this research is, above all, a tribute to you. Thanks especially to Kate McNamara, David Boon, Chris Shakallis and Christoper Barnett for encouragement and sage advice.</p>\r\n\r\n<p>I dedicate this research to those who left us too soon: David Branson, Phillip Crotty, &lsquo;pling (Kevin Prideaux), and Renald Navilly.</p>\r\n\r\n<p>Finally, my deepest thanks and love to my partner, Victoria Lees, who is very much looking forward to me no longer being a PhD student.</p>\r\n\r\n<p>This research is supported by an Australian Government Research Training Program (RTP) Scholarship.</p>\r\n\r\n<p>The digitisation of Splinters video in the David Branson papers was supported by the ACT Government through an ACT Heritage Grant.</p>\r\n\r\n<p><em>The VIllage in Glebe Park</em> and <em>Dirt Babylon</em> were supported by the ACT Government as a part of the Centenary of Canberra.</p>\r\n\r\n<p>The <em>Splinters Theatre: Massive Love of Risk</em> exhibition was supported by the ACT Government through the Canberra Museum and Gallery.</p>\r\n"
+}
+]
+},
+{
+"slug": "home",
+"title": "Home",
+"blocks": [
+{
+"type": "html",
+"html": "<p style=\"box-sizing: border-box; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: Lora, serif; font-size: 16px; font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;\">Welcome to the Splinters Interactive Theatre Archive, devoted to Canberra&#39;s remarkable Splinters Theatre of Spectacle (1985-1998). The site provides an enhanced experience of the archive of this experimental, postdramatic theatre group by providing access to video of performances and behind the scenes, posters, photos, and notebooks, as well as contextual material such as maps and images of venues, and links to other databases and collections.</p>\r\n\r\n<p>The major sections of the site are shown in the menu above. The three lines icon at top right will open a full menu to the left of screen. Your journey may benefit by starting with some basic information from the &#39;About&#39; items above.</p>\r\n"
+},
+{
+"type": "logo",
+"caption": "Splinters logo from the promotional video made by Luhsun Tan and Tim Barass, c.1992"
+}
+]
+}
+]
+}
