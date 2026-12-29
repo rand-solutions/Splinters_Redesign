@@ -13,7 +13,7 @@ npm run dev
 
 ## Publish it
 
-`.github/workflows/demo.yml` publishes to Azure Static Web Apps on every push to `main` that changes the demo or the theme's styles. It needs one repository secret, `AZURE_STATIC_WEB_APPS_API_TOKEN`, holding the deployment token from the Static Web App's Overview page in the Azure portal.
+`.github/workflows/azure-static-web-apps-agreeable-mushroom-03c44cd00.yml` publishes to Azure Static Web Apps on every push to `main` that changes the demo or the theme's styles, and gives each such pull request its own preview address. Azure added the repository secret it uses.
 
 ## Refresh the content
 
